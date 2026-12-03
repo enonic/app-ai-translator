@@ -27,11 +27,11 @@ importers:
         specifier: ~12.0.4
         version: 12.0.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       i18next:
-        specifier: ~27.2.7
-        version: 27.2.7(typescript@7.0.2)
+        specifier: ~27.2.10
+        version: 27.2.10(typescript@7.0.2)
       i18next-http-backend:
-        specifier: ~4.1.1
-        version: 4.1.1
+        specifier: ~4.1.2
+        version: 4.1.2
       lodash.clonedeep:
         specifier: ~4.5.0
         version: 4.5.0
@@ -46,7 +46,7 @@ importers:
         version: 11.2.0
       react-i18next:
         specifier: ~18.0.3
-        version: 18.0.3(@types/react@19.3.3)(i18next@27.2.7(typescript@7.0.2))(react@19.3.0)(typescript@7.0.2)
+        version: 18.0.3(@types/react@19.3.3)(i18next@27.2.10(typescript@7.0.2))(react@19.3.0)(typescript@7.0.2)
       tw-animate-css:
         specifier: ^1.4.0
         version: 1.4.0
@@ -2193,12 +2193,12 @@ packages:
     resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
     engines: {node: '>= 14'}
 
-  i18next-http-backend@4.1.1:
-    resolution: {integrity: sha512-YgstcbFO+J9IriPLi36CqO1WxUQlq1mauQD4PED6DEATMwM9prHe/Soz3/CGWxpUyOa8y4WrrfOsWdBKHhk22w==}
+  i18next-http-backend@4.1.2:
+    resolution: {integrity: sha512-AwcMCsyzucO7puxbqlGARIkmV4DD4wjC6hOEBq6u8x1f+3CGT5kQGmXPIYsV/r48WCBAyWT+TK4gmCz0bx3lNg==}
     engines: {node: '>=18'}
 
-  i18next@27.2.7:
-    resolution: {integrity: sha512-q3XlM8YSo6Nmomd+MQ4JPGJGvhgHwfCRXNeFrM8l0F4TuIuoJBqhCxQrdGDHNMjObRuw5O0ReuU968ZeMVlfnw==}
+  i18next@27.2.10:
+    resolution: {integrity: sha512-v2hQPOZ4yvfhK5CNyXevVjneTX85rDxgTKSV96tftmp89yrF1MEFIDV0i6jYKEnzR3lnWDe62HktDFy6624/UQ==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -4423,9 +4423,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  i18next-http-backend@4.1.1: {}
+  i18next-http-backend@4.1.2: {}
 
-  i18next@27.2.7(typescript@7.0.2):
+  i18next@27.2.10(typescript@7.0.2):
     optionalDependencies:
       typescript: 7.0.2
 
@@ -4763,10 +4763,10 @@ snapshots:
       react: 19.3.0
       scheduler: 0.28.0
 
-  react-i18next@18.0.3(@types/react@19.3.3)(i18next@27.2.7(typescript@7.0.2))(react@19.3.0)(typescript@7.0.2):
+  react-i18next@18.0.3(@types/react@19.3.3)(i18next@27.2.10(typescript@7.0.2))(react@19.3.0)(typescript@7.0.2):
     dependencies:
       html-parse-stringify: 4.0.1
-      i18next: 27.2.7(typescript@7.0.2)
+      i18next: 27.2.10(typescript@7.0.2)
       react: 19.3.0
     optionalDependencies:
       '@types/react': 19.3.3
