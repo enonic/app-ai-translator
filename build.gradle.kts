@@ -41,7 +41,7 @@ repositories {
 node {
     download = true
     version = "24.24.0"
-    pnpmVersion = "11.29.0"
+    pnpmVersion = "11.29.1"
 }
 
 app {
