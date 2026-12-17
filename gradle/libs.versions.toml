@@ -1,5 +1,5 @@
 [versions]
-http-client = "4.1.0-SNAPSHOT"
+http-client = "4.1.0"
 cron = "2.1.0-SNAPSHOT"
 license = "4.1.0-SNAPSHOT"
 enonicDefaults = "2.1.7"
