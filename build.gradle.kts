@@ -14,7 +14,7 @@ val xpVersion: String by project
 dependencies {
     implementation(xplibs.api.script)
 
-    include("com.google.auth:google-auth-library-oauth2-http:1.58.0")
+    include("com.google.auth:google-auth-library-oauth2-http:1.59.0")
     include(xplibs.auth)
     include(xplibs.websocket)
     include(libs.lib.http.client)
@@ -40,8 +40,8 @@ repositories {
 
 node {
     download = true
-    version = "24.22.3"
-    pnpmVersion = "11.29.0"
+    version = "24.24.0"
+    pnpmVersion = "11.29.1"
 }
 
 app {
