@@ -54,7 +54,7 @@
     "@enonic-types/lib-schema": "^8",
     "@enonic-types/lib-task": "^8",
     "@enonic-types/lib-websocket": "^8",
-    "@enonic/ui": "~1.7.1",
+    "@enonic/ui": "~1.8.0",
     "@google/genai": "~3.8.0",
     "@preact/preset-vite": "~2.10.6",
     "@storybook/addon-docs": "~11.1.0",
